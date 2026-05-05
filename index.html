@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Асфальтирование от Валерия Вардановича | Оренбург</title>
+  <meta name="description" content="Профессиональное асфальтирование дорог, парковок, дворов в Оренбурге. Валерий Варданович, Артурик Хачатрян, Вааг Манукян. Гарантия 5 лет.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1a1a2e;
+      --secondary: #16213e;
+      --accent: #e94560;
+      --accent-hover: #c73e54;
+      --light: #f8f9fa;
+      --gray: #6c757d;
+      --dark-gray: #343a40;
+      --success: #28a745;
+      --shadow: 0 10px 30px rgba(0,0,0,0.12);
+      --shadow-hover: 0 20px 40px rgba(0,0,0,0.18);
+      --radius: 16px;
+      --radius-sm: 12px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      color: var(--primary);
+      background: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ===== UTILITIES ===== */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .section { padding: 80px 0; }
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      position: relative;
+      display: inline-block;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+    .section-subtitle {
+      text-align: center;
+      color: var(--gray);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 40px auto 0;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      font-size: 1rem;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+      box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+    }
+    .btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(233, 69, 96, 0.6);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--accent);
+      color: var(--accent);
+    }
+    .btn-outline:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+    .text-center { text-align: center; }
+    .grid { display: grid; gap: 24px; }
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+    /* ===== HEADER ===== */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: rgba(26, 26, 46, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      padding: 12px 0;
+      transition: var(--transition);
+    }
+    header.scrolled {
+      padding: 8px 0;
+      box-shadow: var(--shadow);
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.2rem;
+      text-decoration: none;
+    }
+    .logo-icon {
+      width: 40px; height: 40px;
+      background: var(--accent);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.2rem;
+    }
+    .nav { display: flex; gap: 28px; }
+    .nav a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
+      padding: 4px 0;
+    }
+    .nav a:hover, .nav a.active {
+      color: #fff;
+    }
+    .nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 0; height: 2px;
+      background: var(--accent);
+      transition: var(--transition);
+    }
+    .nav a:hover::after { width: 100%; }
+    .header-contacts {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      color: #fff;
+    }
+    .phone {
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #fff;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .phone:hover { color: var(--accent); }
+    .burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+    }
+    .burger span {
+      width: 24px; height: 3px;
+      background: #fff;
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 80px;
+      /* Modern asphalt background */
+      background: linear-gradient(135deg, rgba(26, 26, 46, 0.92) 0%, rgba(22, 33, 62, 0.88) 100%), 
+                  url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1920&q=80') center/cover;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%; right: -20%;
+      width: 70%; height: 150%;
+      background: radial-gradient(circle, rgba(233,69,96,0.2) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .hero-content {
+      max-width: 700px;
+      color: #fff;
+      position: relative;
+      z-index: 2;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 20px;
+      background: rgba(233, 69, 96, 0.25);
+      border: 2px solid var(--accent);
+      border-radius: 50px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 28px;
+      animation: pulse 2s infinite;
+      backdrop-filter: blur(10px);
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(233, 69, 96, 0.4); }
+      50% { box-shadow: 0 0 0 12px rgba(233, 69, 96, 0); }
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+    .hero-subtitle {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+      margin-bottom: 32px;
+      max-width: 600px;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 2px solid rgba(255,255,255,0.2);
+    }
+    .stat-item strong {
+      display: block;
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+    .stat-item span {
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    /* ===== ADVANTAGES ===== */
+    .advantages { background: var(--light); }
+    .advantage-card {
+      background: #fff;
+      padding: 32px 24px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      text-align: center;
+      border-bottom: 4px solid transparent;
+    }
+    .advantage-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-hover);
+      border-bottom-color: var(--accent);
+    }
+    .advantage-icon {
+      width: 80px; height: 80px;
+      background: linear-gradient(135deg, var(--accent), #ff6b6b);
+      border-radius: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 2.2rem;
+      box-shadow: 0 8px 20px rgba(233, 69, 96, 0.35);
+    }
+    .advantage-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .advantage-card p {
+      color: var(--gray);
+      font-size: 0.95rem;
+    }
+
+    /* ===== SERVICES ===== */
+    .service-card {
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-hover);
+    }
+    .service-img {
+      height: 220px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.5rem;
+      color: rgba(255,255,255,0.95);
+      position: relative;
+      overflow: hidden;
+    }
+    .service-img::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(135deg, rgba(102, 126, 234, 0.8), rgba(118, 75, 162, 0.8));
+    }
+    .service-img span {
+      position: relative;
+      z-index: 1;
+    }
+    .service-content {
+      padding: 28px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .service-content h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .service-content p {
+      color: var(--gray);
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .service-price {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 20px;
+      border-top: 2px solid #f0f0f0;
+      margin-top: auto;
+    }
+    .price-from {
+      font-weight: 800;
+      font-size: 1.4rem;
+      color: var(--primary);
+    }
+    .price-from span {
+      font-size: 0.95rem;
+      color: var(--gray);
+      font-weight: 400;
+    }
+
+    /* ===== PRICING ===== */
+    .pricing-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 14px 32px;
+      background: #fff;
+      border: 2px solid #e9ecef;
+      border-radius: 50px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+      color: var(--dark-gray);
+      font-size: 1rem;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+      transform: scale(1.05);
+    }
+    .pricing-grid {
+      display: none;
+      gap: 24px;
+    }
+    .pricing-grid.active { display: grid; }
+    .price-card {
+      background: #fff;
+      border-radius: var(--radius-sm);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      border-left: 5px solid var(--accent);
+      transition: var(--transition);
+    }
+    .price-card:hover {
+      transform: translateX(8px);
+      box-shadow: var(--shadow-hover);
+    }
+    .price-card h4 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    .price-card .construction {
+      font-size: 0.95rem;
+      color: var(--gray);
+      margin: 16px 0;
+      line-height: 1.6;
+      padding: 12px;
+      background: var(--light);
+      border-radius: 8px;
+    }
+    .price-card .price {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 20px 0;
+    }
+    .price-card .price span {
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: var(--gray);
+    }
+
+    /* ===== ABOUT ===== */
+    .about { 
+      background: linear-gradient(135deg, rgba(26, 26, 46, 0.95), rgba(22, 33, 62, 0.95)),
+                  url('https://images.unsplash.com/photo-1590486803833-1c5dc8ddd4c8?w=1920&q=80') center/cover fixed;
+      color: #fff;
+    }
+    .about .section-subtitle { color: rgba(255,255,255,0.85); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .about-image {
+      background: linear-gradient(135deg, var(--accent), #ff6b6b);
+      border-radius: var(--radius);
+      height: 450px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(233, 69, 96, 0.4);
+    }
+    .about-image::after {
+      content: '15+ лет';
+      position: absolute;
+      bottom: 30px; right: 30px;
+      background: #fff;
+      color: var(--accent);
+      padding: 12px 24px;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 800;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .team-member {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      background: rgba(255,255,255,0.08);
+      padding: 20px;
+      border-radius: var(--radius-sm);
+      backdrop-filter: blur(10px);
+    }
+    .team-avatar {
+      width: 64px; height: 64px;
+      background: linear-gradient(135deg, var(--accent), #ff6b6b);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+      box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+    }
+    .team-info strong {
+      display: block;
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .team-info span {
+      font-size: 0.9rem;
+      color: var(--accent);
+      font-weight: 700;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .team-info p {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.5;
+    }
+
+    /* ===== PORTFOLIO ===== */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .portfolio-item {
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .portfolio-item:hover {
+      transform: scale(1.04);
+      box-shadow: var(--shadow-hover);
+    }
+    .portfolio-item::before {
+      content: '🛣️';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 3.5rem;
+      opacity: 0.9;
+    }
+    .portfolio-overlay {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 24px;
+      background: linear-gradient(transparent, rgba(0,0,0,0.9));
+      color: #fff;
+      transform: translateY(100%);
+      transition: var(--transition);
+    }
+    .portfolio-item:hover .portfolio-overlay {
+      transform: translateY(0);
+    }
+    .portfolio-overlay h4 {
+      font-weight: 700;
+      margin-bottom: 6px;
+      font-size: 1.2rem;
+    }
+    .portfolio-overlay p {
+      font-size: 0.95rem;
+      opacity: 0.95;
+    }
+
+    /* ===== CLIENTS ===== */
+    .clients { background: var(--light); }
+    .clients-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 32px;
+      align-items: center;
+      margin-top: 48px;
+    }
+    .client-logo {
+      background: #fff;
+      padding: 24px;
+      border-radius: var(--radius-sm);
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--dark-gray);
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      min-height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .client-logo:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    /* ===== STEPS ===== */
+    .steps {
+      counter-reset: step;
+    }
+    .step-item {
+      display: flex;
+      gap: 28px;
+      padding: 28px 0;
+      border-bottom: 2px solid #f0f0f0;
+      position: relative;
+    }
+    .step-item:last-child { border-bottom: none; }
+    .step-number {
+      min-width: 56px; height: 56px;
+      background: linear-gradient(135deg, var(--accent), #ff6b6b);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+      position: relative;
+      box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+    }
+    .step-item::before {
+      counter-increment: step;
+      content: counter(step);
+    }
+    .step-content h4 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    .step-content p {
+      color: var(--gray);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    /* ===== CONTACT FORM ===== */
+    .contact-section {
+      background: linear-gradient(135deg, rgba(26, 26, 46, 0.97), rgba(22, 33, 62, 0.97)),
+                  url('https://images.unsplash.com/photo-1513828583688-c52646db4255?w=1920&q=80') center/cover fixed;
+      color: #fff;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+    .contact-info h3 {
+      font-size: 2rem;
+      margin-bottom: 32px;
+    }
+    .contact-item {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 28px;
+      align-items: flex-start;
+    }
+    .contact-icon {
+      width: 56px; height: 56px;
+      background: rgba(233, 69, 96, 0.25);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+      backdrop-filter: blur(10px);
+      border: 2px solid rgba(233, 69, 96, 0.4);
+    }
+    .contact-text strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1.1rem;
+      color: #fff;
+    }
+    .contact-text a, .contact-text span {
+      color: rgba(255,255,255,0.95);
+      text-decoration: none;
+      transition: var(--transition);
+      font-size: 1.05rem;
+    }
+    .contact-text a:hover { color: var(--accent); }
+    .form-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 40px;
+      color: var(--primary);
+      box-shadow: 0 25px 70px rgba(0,0,0,0.3);
+    }
+    .form-group { margin-bottom: 24px; }
+    .form-group label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--primary);
+    }
+    .form-control {
+      width: 100%;
+      padding: 16px 20px;
+      border: 2px solid #e9ecef;
+      border-radius: 12px;
+      font-size: 1rem;
+      transition: var(--transition);
+      font-family: inherit;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 5px rgba(233, 69, 96, 0.15);
+    }
+    textarea.form-control {
+      min-height: 130px;
+      resize: vertical;
+    }
+    .form-note {
+      font-size: 0.9rem;
+      color: var(--gray);
+      margin-top: 20px;
+      text-align: center;
+    }
+    .form-note a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--primary);
+      color: rgba(255,255,255,0.85);
+      padding: 70px 0 30px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 40px;
+      margin-bottom: 50px;
+    }
+    .footer-brand .logo {
+      margin-bottom: 20px;
+      font-size: 1.3rem;
+    }
+    .footer-brand p {
+      font-size: 1rem;
+      margin-bottom: 24px;
+      opacity: 0.9;
+      line-height: 1.7;
+    }
+    .footer-contacts a {
+      display: block;
+      color: rgba(255,255,255,0.95);
+      text-decoration: none;
+      margin-bottom: 12px;
+      transition: var(--transition);
+      font-size: 1.05rem;
+    }
+    .footer-contacts a:hover { color: var(--accent); }
+    .footer-title {
+      font-weight: 800;
+      font-size: 1.2rem;
+      margin-bottom: 24px;
+      color: #fff;
+    }
+    .footer-links a {
+      display: block;
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      margin-bottom: 12px;
+      transition: var(--transition);
+      font-size: 1rem;
+    }
+    .footer-links a:hover {
+      color: var(--accent);
+      padding-left: 6px;
+    }
+    .footer-bottom {
+      padding-top: 30px;
+      border-top: 2px solid rgba(255,255,255,0.12);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.95rem;
+    }
+    .footer-bottom a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate {
+      animation: fadeInUp 0.6s ease forwards;
+      opacity: 0;
+    }
+    .animate:nth-child(1) { animation-delay: 0.1s; }
+    .animate:nth-child(2) { animation-delay: 0.2s; }
+    .animate:nth-child(3) { animation-delay: 0.3s; }
+    .animate:nth-child(4) { animation-delay: 0.4s; }
+    .animate:nth-child(5) { animation-delay: 0.5s; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .hero h1 { font-size: 2.4rem; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav { display: none; }
+      .burger { display: flex; }
+      .header-contacts .phone { display: none; }
+      .hero h1 { font-size: 2rem; }
+      .hero-subtitle { font-size: 1.2rem; }
+      .hero p { font-size: 1.05rem; }
+      .hero-stats { flex-wrap: wrap; gap: 24px; }
+      .section { padding: 60px 0; }
+      .section-title { font-size: 1.9rem; }
+      .team-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .form-card { padding: 28px; }
+    }
+    @media (max-width: 480px) {
+      .hero-buttons { flex-direction: column; }
+      .btn { width: 100%; justify-content: center; }
+      .pricing-tabs { flex-direction: column; align-items: center; }
+      .tab-btn { width: 100%; max-width: 320px; }
+      .hero h1 { font-size: 1.75rem; }
+    }
+
+    /* ===== MOBILE MENU ===== */
+    .mobile-menu {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: var(--primary);
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      transform: translateX(100%);
+      transition: var(--transition);
+    }
+    .mobile-menu.active { transform: translateX(0); }
+    .mobile-menu a {
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .mobile-menu a:hover { color: var(--accent); }
+    .mobile-close {
+      position: absolute;
+      top: 24px; right: 24px;
+      width: 48px; height: 48px;
+      background: rgba(233, 69, 96, 0.2);
+      border: 2px solid var(--accent);
+      border-radius: 50%;
+      color: #fff;
+      font-size: 1.8rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">ВВ</div>
+        Асфальтирование от Валерия Вардановича
+      </a>
+      <nav class="nav">
+        <a href="#services" class="active">Услуги</a>
+        <a href="#pricing">Цены</a>
+        <a href="#about">О нас</a>
+        <a href="#portfolio">Работы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="header-contacts">
+        <a href="tel:515005" class="phone">📞 51-50-05</a>
+        <a href="#contact" class="btn">Заказать звонок</a>
+      </div>
+      <div class="burger" id="burger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <a href="#services" onclick="closeMenu()">Услуги</a>
+    <a href="#pricing" onclick="closeMenu()">Цены</a>
+    <a href="#about" onclick="closeMenu()">О нас</a>
+    <a href="#portfolio" onclick="closeMenu()">Работы</a>
+    <a href="#contact" onclick="closeMenu()">Контакты</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">✨ Профессиональная команда с 2006 года</div>
+        <h1>Асфальтирование в Оренбурге под ключ с гарантией 5 лет</h1>
+        <div class="hero-subtitle">
+          <span>👷</span>
+          <span>Валерий Варданович</span>
+          <span>+</span>
+          <span>Артурик Хачатрян</span>
+          <span>+</span>
+          <span>Вааг Манукян</span>
+        </div>
+        <p>Профессиональная укладка асфальта для дорог, парковок, дворов и дачных участков. Бесплатный выезд инженера и расчёт сметы в день обращения.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn">📞 Рассчитать стоимость</a>
+          <a href="#services" class="btn btn-outline">Наши услуги</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>15+ лет</strong>
+            <span>на рынке</span>
+          </div>
+          <div class="stat-item">
+            <strong>500+</strong>
+            <span>объектов</span>
+          </div>
+          <div class="stat-item">
+            <strong>5 лет</strong>
+            <span>гарантия</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ADVANTAGES ===== -->
+  <section class="section advantages">
+    <div class="container">
+      <h2 class="section-title">Почему выбирают нас</h2>
+      <p class="section-subtitle">Работаем честно, качественно и в срок — более 500 довольных клиентов в Оренбурге и области</p>
+      
+      <div class="grid grid-4" style="margin-top: 48px;">
+        <div class="advantage-card animate">
+          <div class="advantage-icon">💰</div>
+          <h3>Фиксированная цена</h3>
+          <p>Смета утверждается до начала работ. Никаких скрытых доплат и неожиданных расходов.</p>
+        </div>
+        <div class="advantage-card animate">
+          <div class="advantage-icon">🎁</div>
+          <h3>Бесплатный выезд</h3>
+          <p>Замер, консультация и расчёт стоимости — бесплатно. Инженер приедет в удобное для вас время.</p>
+        </div>
+        <div class="advantage-card animate">
+          <div class="advantage-icon">🛡️</div>
+          <h3>Гарантия 5 лет</h3>
+          <p>Используем сертифицированные материалы и современную технику. Даём официальную гарантию.</p>
+        </div>
+        <div class="advantage-card animate">
+          <div class="advantage-icon">🧹</div>
+          <h3>Чистота после работ</h3>
+          <p>Увозим весь строительный мусор. Вы получаете готовый объект — ровный асфальт без лишних хлопот.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section-title">Наши услуги</h2>
+      <p class="section-subtitle">Выполняем асфальтные работы любой сложности — от дорожек на даче до промышленных парковок</p>
+      
+      <div class="grid grid-3" style="margin-top: 48px;">
+        <div class="service-card animate">
+          <div class="service-img"><span>🛣️</span></div>
+          <div class="service-content">
+            <h3>Асфальтирование дорог</h3>
+            <p>Полный цикл работ: геодезия, подготовка основания, укладка асфальта, разметка. Работаем с дорогами любой категории.</p>
+            <div class="service-price">
+              <div class="price-from">от 2 700 ₽ <span>/ м²</span></div>
+              <a href="#contact" class="btn btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">Заказать</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="service-card animate">
+          <div class="service-img"><span>🅿️</span></div>
+          <div class="service-content">
+            <h3>Парковки и стоянки</h3>
+            <p>Удобные и долговечные парковочные зоны для ТЦ, офисов, жилых комплексов. Разметка и водоотвод в комплекте.</p>
+            <div class="service-price">
+              <div class="price-from">от 2 700 ₽ <span>/ м²</span></div>
+              <a href="#contact" class="btn btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">Заказать</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="service-card animate">
+          <div class="service-img"><span>🔧</span></div>
+          <div class="service-content">
+            <h3>Ямочный ремонт</h3>
+            <p>Быстрое восстановление асфальтового покрытия. Устраняем выбоины, трещины и просадки с гарантией качества.</p>
+            <div class="service-price">
+              <div class="price-from">от 1 500 ₽ <span>/ м²</span></div>
+              <a href="#contact" class="btn btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">Заказать</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="service-card animate">
+          <div class="service-img"><span>🏡</span></div>
+          <div class="service-content">
+            <h3>Дворы и придомовые территории</h3>
+            <p>Асфальтирование дворов, подъездных путей, зон отдыха. Аккуратно, быстро, с учётом пожеланий жильцов.</p>
+            <div class="service-price">
+              <div class="price-from">от 1 800 ₽ <span>/ м²</span></div>
+              <a href="#contact" class="btn btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">Заказать</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="service-card animate">
+          <div class="service-img"><span>🚶</span></div>
+          <div class="service-content">
+            <h3>Тротуары и дорожки</h3>
+            <p>Удобные пешеходные зоны в парках, на дачах, вокруг зданий. Прочное покрытие, устойчивое к погодным условиям.</p>
+            <div class="service-price">
+              <div class="price-from">от 1 500 ₽ <span>/ м²</span></div>
+              <a href="#contact" class="btn btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">Заказать</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="service-card animate">
+          <div class="service-img"><span>🌳</span></div>
+          <div class="service-content">
+            <h3>Дачные участки</h3>
+            <p>Практичное асфальтовое покрытие для дач: подъезды, площадки, зоны отдыха. Быстро, чисто, по доступной цене.</p>
+            <div class="service-price">
+              <div class="price-from">от 1 800 ₽ <span>/ м²</span></div>
+              <a href="#contact" class="btn btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">Заказать</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="section" id="pricing" style="background: var(--light);">
+    <div class="container">
+      <h2 class="section-title">Прайс-лист</h2>
+      <p class="section-subtitle">Цены указаны за 1 м² с учётом материалов и работ. Точная стоимость — после бесплатного выезда инженера</p>
+      
+      <div class="pricing-tabs">
+        <button class="tab-btn active" data-tab="small">Площадь до 200 м²</button>
+        <button class="tab-btn" data-tab="large">Площадь от 200 м² ✨ Выгодно</button>
+      </div>
+      
+      <div class="pricing-grid active" id="small">
+        <div class="price-card">
+          <h4>Тротуар / отмостка</h4>
+          <div class="construction">Щебень 10 см + асфальт 4 см</div>
+          <div class="price">2 000 ₽ <span>/ м²</span></div>
+        </div>
+        <div class="price-card">
+          <h4>На готовое основание</h4>
+          <div class="construction">Укладка асфальта 4 см на подготовленную поверхность</div>
+          <div class="price">1 500 ₽ <span>/ м²</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Дорога для легковых авто</h4>
+          <div class="construction">ПГС 10 см + щебень 15 см + асфальт 5-6 см</div>
+          <div class="price">3 000 ₽ <span>/ м²</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Дорога для грузовых авто</h4>
+          <div class="construction">ПГС 10 см + щебень 15 см + асфальт 6+5 см (2 слоя)</div>
+          <div class="price">4 200 ₽ <span>/ м²</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Бордюр</h4>
+          <div class="construction">Установка дорожного бортового камня</div>
+          <div class="price">2 000 ₽ <span>/ м.п.</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Поребрик</h4>
+          <div class="construction">Установка тротуарного поребрика</div>
+          <div class="price">1 200 ₽ <span>/ м.п.</span></div>
+        </div>
+      </div>
+      
+      <div class="pricing-grid" id="large">
+        <div class="price-card">
+          <h4>Тротуар / отмостка</h4>
+          <div class="construction">Щебень 10 см + асфальт 4 см</div>
+          <div class="price">1 800 ₽ <span>/ м²</span></div>
+        </div>
+        <div class="price-card">
+          <h4>На готовое основание</h4>
+          <div class="construction">Укладка асфальта 4 см на подготовленную поверхность</div>
+          <div class="price">1 500 ₽ <span>/ м²</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Дорога для легковых авто</h4>
+          <div class="construction">ПГС 10 см + щебень 15 см + асфальт 5-6 см</div>
+          <div class="price">2 700 ₽ <span>/ м²</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Дорога для грузовых авто</h4>
+          <div class="construction">ПГС 10 см + щебень 15 см + асфальт 6+5 см (2 слоя)</div>
+          <div class="price">3 500 ₽ <span>/ м²</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Бордюр</h4>
+          <div class="construction">Установка дорожного бортового камня</div>
+          <div class="price">2 000 ₽ <span>/ м.п.</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Поребрик</h4>
+          <div class="construction">Установка тротуарного поребрика</div>
+          <div class="price">1 200 ₽ <span>/ м.п.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section-title">О команде</h2>
+      <p class="section-subtitle">Валерий Варданович, Артурик Хачатрян и Вааг Манукян — надёжные партнёры в сфере асфальтирования с 2006 года</p>
+      
+      <div class="about-grid" style="margin-top: 48px;">
+        <div class="about-image">️</div>
+        <div>
+          <h3 style="font-size: 2rem; margin-bottom: 24px;">15+ лет опыта и сотни реализованных проектов</h3>
+          <p style="margin-bottom: 28px; opacity: 0.9; line-height: 1.7; font-size: 1.05rem;">
+            Мы не фирма-однодневка, а официальное юридическое лицо с безупречной репутацией. 
+            Работаем по договору, предоставляем закрывающие документы и гарантию на все виды работ.
+          </p>
+          
+          <div class="team-grid">
+            <div class="team-member">
+              <div class="team-avatar">ВВ</div>
+              <div class="team-info">
+                <strong>Валерий Варданович</strong>
+                <span>Руководитель проекта</span>
+                <p>Координирует весь процесс асфальтирования от проекта до сдачи объекта.</p>
+              </div>
+            </div>
+            <div class="team-member">
+              <div class="team-avatar">АХ</div>
+              <div class="team-info">
+                <strong>Артурик Хачатрян</strong>
+                <span>Специалист по работам</span>
+                <p>Отвечает за качество укладки и соблюдение технологий.</p>
+              </div>
+            </div>
+            <div class="team-member">
+              <div class="team-avatar">ВМ</div>
+              <div class="team-info">
+                <strong>Вааг Манукян</strong>
+                <span>Технический директор</span>
+                <p>Контролирует подготовку основания и работу техники.</p>
+              </div>
+            </div>
+            <div class="team-member">
+              <div class="team-avatar">100%</div>
+              <div class="team-info">
+                <strong>Гарантия качества</strong>
+                <span>Официальный договор</span>
+                <p>Все работы застрахованы и гарантированы.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div style="margin-top: 40px; display: flex; gap: 32px; flex-wrap: wrap;">
+            <div>
+              <strong style="font-size: 1.8rem; color: var(--accent);">2006</strong>
+              <div style="opacity: 0.85;">Год основания</div>
+            </div>
+            <div>
+              <strong style="font-size: 1.8rem; color: var(--accent);">500+</strong>
+              <div style="opacity: 0.85;">Объектов</div>
+            </div>
+            <div>
+              <strong style="font-size: 1.8rem; color: var(--accent);">5 лет</strong>
+              <div style="opacity: 0.85;">Гарантия</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <h2 class="section-title">Наши работы</h2>
+      <p class="section-subtitle">Примеры реализованных проектов в Оренбурге и области</p>
+      
+      <div class="portfolio-grid" style="margin-top: 48px;">
+        <div class="portfolio-item animate">
+          <div class="portfolio-overlay">
+            <h4>ЖК «Вишнёвый квартал»</h4>
+            <p>Асфальтирование внутренних проездов, 3 200 м²</p>
+          </div>
+        </div>
+        <div class="portfolio-item animate">
+          <div class="portfolio-overlay">
+            <h4>ТК «Город Локомотив»</h4>
+            <p>Парковка для посетителей, 1 800 м²</p>
+          </div>
+        </div>
+        <div class="portfolio-item animate">
+          <div class="portfolio-overlay">
+            <h4>Парк «Приуралье»</h4>
+            <p>Пешеходные дорожки, 2 500 м²</p>
+          </div>
+        </div>
+        <div class="portfolio-item animate">
+          <div class="portfolio-overlay">
+            <h4>Дилер Mercedes-Benz</h4>
+            <p>Стоянка для автомобилей, 1 200 м²</p>
+          </div>
+        </div>
+        <div class="portfolio-item animate">
+          <div class="portfolio-overlay">
+            <h4>Частный дом, пос. Пригородный</h4>
+            <p>Подъездная дорога и площадка, 350 м²</p>
+          </div>
+        </div>
+        <div class="portfolio-item animate">
+          <div class="portfolio-overlay">
+            <h4>Детская поликлиника №4</h4>
+            <p>Ремонт подъездных путей, 900 м²</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center" style="margin-top: 48px;">
+        <a href="#contact" class="btn" style="padding: 16px 40px; font-size: 1.1rem;">Хочу так же! Рассчитать мой объект</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLIENTS ===== -->
+  <section class="section clients">
+    <div class="container">
+      <h2 class="section-title">Нам доверяют</h2>
+      <p class="section-subtitle">Сотрудничаем с частными лицами, ИП и крупными организациями</p>
+      
+      <div class="clients-grid">
+        <div class="client-logo">Оренбурггражданстрой</div>
+        <div class="client-logo">ФСБ России</div>
+        <div class="client-logo">ДГКБ Поликлиника №4</div>
+        <div class="client-logo">ТК «Город Локомотив»</div>
+        <div class="client-logo">Каскад-Авто</div>
+        <div class="client-logo">Уралкомплект</div>
+        <div class="client-logo">ТК «Сокол»</div>
+        <div class="client-logo">Приуральский сельсовет</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STEPS ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Как мы работаем</h2>
+      <p class="section-subtitle">Прозрачный процесс от заявки до сдачи объекта — всего 4 простых шага</p>
+      
+      <div class="steps" style="margin-top: 48px; max-width: 850px; margin-left: auto; margin-right: auto;">
+        <div class="step-item animate">
+          <div class="step-number"></div>
+          <div class="step-content">
+            <h4>Заявка и консультация</h4>
+            <p>Вы оставляете заявку или звоните. Обсуждаем детали, отвечаем на вопросы, назначаем время выезда инженера.</p>
+          </div>
+        </div>
+        <div class="step-item animate">
+          <div class="step-number"></div>
+          <div class="step-content">
+            <h4>Замеры и расчёт</h4>
+            <p>Специалист приезжает на объект, делает замеры, составляет смету. В тот же день согласовываем сроки и вносим предоплату.</p>
+          </div>
+        </div>
+        <div class="step-item animate">
+          <div class="step-number"></div>
+          <div class="step-content">
+            <h4>Выполнение работ</h4>
+            <p>Приступаем к асфальтированию в согласованный день. Используем собственную технику и сертифицированные материалы.</p>
+          </div>
+        </div>
+        <div class="step-item animate">
+          <div class="step-number"></div>
+          <div class="step-content">
+            <h4>Приёмка и гарантия</h4>
+            <p>Вы принимаете работу, оплачиваете остаток. Получаете акт выполненных работ и гарантию 5 лет на покрытие.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT FORM ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <h2 class="section-title" style="color: #fff;">Рассчитаем стоимость бесплатно</h2>
+      <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Оставьте заявку — Валерий Варданович свяжется с вами в течение 30 минут</p>
+      
+      <div class="contact-grid" style="margin-top: 48px;">
+        <div class="contact-info">
+          <h3>Контактная информация</h3>
+          
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-text">
+              <strong>Адрес офиса</strong>
+              <span>г. Оренбург, проезд Автоматики, 14</span>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-text">
+              <strong>Телефон</strong>
+              <a href="tel:515005">51-50-05</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-text">
+              <strong>Email</strong>
+              <a href="mailto:K214578@yandex.ru">K214578@yandex.ru</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div class="contact-text">
+              <strong>Режим работы</strong>
+              <span>Пн-Сб: 8:00–20:00, Вс: выходной</span>
+            </div>
+          </div>
+          
+          <div style="margin-top: 40px; padding: 24px; background: rgba(233, 69, 96, 0.2); border-radius: var(--radius-sm); backdrop-filter: blur(10px); border: 2px solid rgba(233, 69, 96, 0.4);">
+            <strong style="display: block; margin-bottom: 10px; font-size: 1.1rem;">💡 Совет</strong>
+            <span style="font-size: 1rem; opacity: 0.95; line-height: 1.6;">
+              Укажите примерную площадь и тип объекта в заявке — это ускорит подготовку расчёта.
+            </span>
+          </div>
+        </div>
+        
+        <div class="form-card">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Ваше имя *</label>
+              <input type="text" id="name" class="form-control" placeholder="Иван Иванов" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">Телефон *</label>
+              <input type="tel" id="phone" class="form-control" placeholder="+7 (___) ___-__-__" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="object">Тип объекта</label>
+              <select id="object" class="form-control">
+                <option value="">Выберите тип</option>
+                <option>Дорога / проезд</option>
+                <option>Парковка / стоянка</option>
+                <option>Двор / придомовая территория</option>
+                <option>Тротуар / дорожка</option>
+                <option>Дачный участок</option>
+                <option>Ямочный ремонт</option>
+                <option>Другое</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="area">Примерная площадь (м²)</label>
+              <input type="number" id="area" class="form-control" placeholder="Например: 150" min="1">
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Комментарий</label>
+              <textarea id="message" class="form-control" placeholder="Дополнительные пожелания..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn" style="width: 100%; justify-content: center; padding: 16px;">
+              📤 Отправить заявку
+            </button>
+            
+            <p class="form-note">
+              Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">ВВ</div>
+            Асфальтирование от Валерия Вардановича
+          </a>
+          <p>Профессиональное асфальтирование в Оренбурге и области с 2006 года. Валерий Варданович, Артурик Хачатрян, Вааг Манукян. Гарантия качества, фиксированные цены, бесплатный выезд инженера.</p>
+          <div style="display: flex; gap: 12px; margin-top: 20px;">
+            <a href="#" style="width: 44px; height: 44px; background: rgba(233, 69, 96, 0.2); border: 2px solid var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; text-decoration: none; transition: var(--transition); font-weight: 700;">VK</a>
+            <a href="#" style="width: 44px; height: 44px; background: rgba(233, 69, 96, 0.2); border: 2px solid var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; text-decoration: none; transition: var(--transition); font-weight: 700;">TG</a>
+            <a href="#" style="width: 44px; height: 44px; background: rgba(233, 69, 96, 0.2); border: 2px solid var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; text-decoration: none; transition: var(--transition); font-weight: 700;">WA</a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <div class="footer-title">Услуги</div>
+          <a href="#services">Асфальтирование дорог</a>
+          <a href="#services">Парковки и стоянки</a>
+          <a href="#services">Ямочный ремонт</a>
+          <a href="#services">Дворы и территории</a>
+          <a href="#services">Тротуары и дорожки</a>
+        </div>
+        
+        <div class="footer-links">
+          <div class="footer-title">Информация</div>
+          <a href="#about">О команде</a>
+          <a href="#portfolio">Наши работы</a>
+          <a href="#pricing">Прайс-лист</a>
+          <a href="#">Гарантии</a>
+          <a href="#">Документы</a>
+        </div>
+        
+        <div class="footer-contacts">
+          <div class="footer-title">Контакты</div>
+          <a href="tel:515005">📞 51-50-05</a>
+          <a href="mailto:K214578@yandex.ru">✉️ K214578@yandex.ru</a>
+          <span style="margin-top: 8px; display: block; line-height: 1.6;">📍 г. Оренбург,<br>пр. Автоматики, 14</span>
+          <span style="margin-top: 16px; display: block; font-size: 0.9rem; opacity: 0.8; line-height: 1.6;">
+            ИНН/КПП 5611036120 / 561101001<br>
+            ОГРН 1065611004744
+          </span>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <span>© 2006–2026 Асфальтирование от Валерия Вардановича. Все права защищены.</span>
+        <div style="display: flex; gap: 28px;">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Договор оферты</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script>
+    // Mobile menu toggle
+    const burger = document.getElementById('burger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileClose = document.getElementById('mobileClose');
+    
+    burger.addEventListener('click', () => {
+      mobileMenu.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+    
+    mobileClose.addEventListener('click', closeMenu);
+    
+    function closeMenu() {
+      mobileMenu.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    
+    // Close menu on link click
+    document.querySelectorAll('.mobile-menu a').forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+    
+    // Header scroll effect
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+    
+    // Pricing tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.pricing-grid').forEach(g => g.classList.remove('active'));
+        
+        btn.classList.add('active');
+        const tabId = btn.dataset.tab;
+        document.getElementById(tabId).classList.add('active');
+      });
+    });
+    
+    // Form validation & submission
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const phone = document.getElementById('phone').value;
+      const name = document.getElementById('name').value;
+      
+      const phoneRegex = /^[\d\s\+\-\(\)]{10,}$/;
+      if (!phoneRegex.test(phone)) {
+        alert('Пожалуйста, введите корректный номер телефона');
+        return;
+      }
+      
+      alert(`✅ Спасибо, ${name}!\n\nВаша заявка принята. Валерий Варданович свяжется с вами в течение 30 минут по номеру ${phone}.`);
+      
+      this.reset();
+    });
+    
+    // Phone mask
+    document.getElementById('phone').addEventListener('input', function(e) {
+      let value = e.target.value.replace(/\D/g, '');
+      if (value.length > 0) value = '+7 (' + value;
+      if (value.length > 4) value = value.slice(0, 4) + ') ' + value.slice(4);
+      if (value.length > 9) value = value.slice(0, 9) + '-' + value.slice(9);
+      if (value.length > 12) value = value.slice(0, 12) + '-' + value.slice(12);
+      if (value.length > 15) value = value.slice(0, 15);
+      e.target.value = value;
+    });
+    
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+    
+    // Animate on scroll
+    const animateElements = document.querySelectorAll('.animate');
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = 1;
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+    
+    animateElements.forEach(el => {
+      el.style.opacity = 0;
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+    
+    if (window.scrollY > 50) {
+      document.querySelector('header').classList.add('scrolled');
+    }
+  </script>
+
+</body>
+</html>
